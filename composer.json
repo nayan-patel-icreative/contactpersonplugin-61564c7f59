@@ -1,0 +1,31 @@
+{
+  "name": "generated/shopware-contact-person",
+  "description": "Contact person plugin (generated)",
+  "type": "shopware-platform-plugin",
+  "license": "MIT",
+  "require": {
+    "php": "^8.2"
+  },
+  "require-dev": {
+    "phpstan/phpstan": "^1.11",
+    "nunomaduro/phpinsights": "^2.11",
+    "phpunit/phpunit": "^10.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "ICTECHContactPerson\\\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\\\": "tests/"
+    }
+  },
+  "extra": {
+    "shopware-plugin-class": "ICTECHContactPerson\\\\ContactPersonPlugin",
+    "label": {
+      "en-GB": "Contact Person Plugin",
+      "de-DE": "Kontaktpersonen-Plugin"
+    }
+  }
+}
